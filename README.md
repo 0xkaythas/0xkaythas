@@ -35,4 +35,4 @@ Web application penetration tester with a background in **Offensive Security** a
 
 | TryHackMe 2026 Recap | CVE Alter Ego (`CVE-2024-37032`) |
 | :---: | :---: |
-| [![TryHackMe 2026 Recap](./recapme-2026-fax.png)](https://tryhackme.com/recapme-2026/0xkaythas?side=red) | [![Probllama Badge](./recapme-2026-cve-reveal.png)](https://tryhackme.com/recapme-2026/0xkaythas?side=red) |
+| [![TryHackMe 2026 Recap](./recapme-2026-fax(blue).png)](https://tryhackme.com/recapme-2026/0xkaythas?side=red) | [![Probllama Badge](./recapme-2026-cve-reveal.png)](https://tryhackme.com/recapme-2026/0xkaythas?side=red) |
