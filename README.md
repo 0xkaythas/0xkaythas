@@ -1,4 +1,6 @@
-<img width="800" height="263" alt="Banner_Fixed" src="https://github.com/user-attachments/assets/8246aed4-4e36-4b8e-a2ff-daf3de44c6ad" />
+<p align="center">
+  <img width="100%" alt="0xkaythas banner" src="https://github.com/user-attachments/assets/8246aed4-4e36-4b8e-a2ff-daf3de44c6ad" />
+</p>
 
 
 
