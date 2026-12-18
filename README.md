@@ -70,27 +70,18 @@ Driven by continuous learning, practical research, and a commitment to understan
 - [ ] Expand practical web vulnerability research.
 - [ ] Improve exploitation methodology and technical reporting.
 
+
 ### `05 // 2026 HIGHLIGHTS`
 
 <p align="center">
-  <strong>TRYHACKME — 2026 RECAP</strong>
-</p>
-
-<p align="center">
   <a href="https://tryhackme.com/recapme-2026/0xkaythas?side=red">
-    <img width="85%" src="./recapme-2026-fax(blue).png" alt="TryHackMe 2026 Recap" />
+    <img src="./recapme-2026-fax(blue).png" width="49%" alt="TryHackMe 2026 Recap" />
+  </a>
+  <a href="https://tryhackme.com/recapme-2026/0xkaythas?side=red">
+    <img src="./recapme-2026-cve-reveal.png" width="49%" alt="CVE Alter Ego" />
   </a>
 </p>
 
-<p align="center">
-  <strong>CVE RESEARCH — ALTER EGO</strong>
-</p>
-
-<p align="center">
-  <a href="https://tryhackme.com/recapme-2026/0xkaythas?side=red">
-    <img width="85%" src="./recapme-2026-cve-reveal.png" alt="CVE Alter Ego Highlight" />
-  </a>
-</p>
 
 ### `06 // SECURITY PHILOSOPHY`
 
